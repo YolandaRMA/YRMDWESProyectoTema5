@@ -4,7 +4,7 @@
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Ejercicios Tema 4</title>
+        <title>Ejercicios Tema 5</title>
         <link rel="stylesheet" href="webroot/css/estilos.css">
         <style>
             table:first-of-type {
@@ -45,13 +45,9 @@
                     <tr>
                         <td>Eliminación</td>
                         <td><a href="./mostrarcodigo/muestraScriptDelete.php">Código</a></td>
-                    </tr>
+                    </tr>                  
                     <tr>
-                        <td>Config home</td>
-                        <td><a href="./mostrarcodigo/muestraConfigHome.php">Código</a></td>
-                    </tr>
-                    <tr>
-                        <td>config</td>
+                        <td>Config</td>
                         <td><a href="./mostrarcodigo/muestraConfig.php">Código</a></td>
                     </tr>
                     <tr>

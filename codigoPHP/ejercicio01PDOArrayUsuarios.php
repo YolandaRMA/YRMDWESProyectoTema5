@@ -20,11 +20,11 @@
             //se crea array con los usuarios y contraseñas permitidos.
             $aUsuariosPermitidos = [
             'admin' => [
-                'password' => 'paso123',
+                'password' => 'paso',
                 'descripcion' => 'Usuario administrador'
             ],
             'yolanda' => [
-                'password' => 'paso321',
+                'password' => 'paso',
                 'descripcion' => 'Yolanda Rodríguez'
                 ]
             ];
