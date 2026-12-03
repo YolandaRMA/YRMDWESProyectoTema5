@@ -1,0 +1,10 @@
+# Se establecen las páginas personalizadas para los errores 404 y 403.
+ErrorDocument 404 /error/404.html
+ErrorDocument 403 /error/403.html
+
+# Se permite que Apache transmita la cabecera Authorization a PHP-FPM.
+# De esta forma, PHP puede recuperar el usuario y la contraseña
+# mediante las variables PHP_AUTH_USER y PHP_AUTH_PW.
+# Se evita así que el navegador solicite continuamente la identificación
+# aunque las credenciales introducidas sean correctas.
+SetEnvIf Authorization "(.*)" HTTP_AUTHORIZATION=$1

@@ -10,7 +10,7 @@
 
         <main>
             <?php
-            highlight_file("../codigoPHP/ejercicio01PDOArrayUsuarios.php");
+            highlight_file("../codigoPHP/ejercicio01PDO.php");
             ?>
         </main>
         <footer>

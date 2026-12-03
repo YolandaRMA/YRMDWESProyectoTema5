@@ -8,18 +8,18 @@
 
 <!--configuracion de casa-->
 <?php
-//define('HOST', "mysql:host=192.168.1.100;dbname=DBYRMDWESProyectoTema5;charset=utf8mb4"); 
-//define('DBNAME', "DBYRMDWESProyectoTema5"); 
-//define('USER', "userYRMDWESProyectoTema5");
-//define('PASS', "paso");
+define('HOST', "mysql:host=192.168.1.100;dbname=DBYRMDWESProyectoTema5;charset=utf8mb4"); 
+define('DBNAME', "DBYRMDWESProyectoTema5"); 
+define('USER', "userYRMDWESProyectoTema5");
+define('PASS', "paso");
 ?>
 
 <!--configuracion explotacion-->
 <?php
-define('HOST', "mysql:host=localhost;dbname=DBYRMDWESProyectoTema5;charset=utf8mb4"); 
-define('DBNAME', "DBYRMDWESProyectoTema5"); 
-define('USER', "userYRMDWESProyectoTema5");
-define('PASS', "Paso1234.");
+//define('HOST', "mysql:host=localhost;dbname=DBYRMDWESProyectoTema5;charset=utf8mb4"); 
+//define('DBNAME', "DBYRMDWESProyectoTema5"); 
+//define('USER', "userYRMDWESProyectoTema5");
+//define('PASS', "Paso1234.");
 ?>
 
 

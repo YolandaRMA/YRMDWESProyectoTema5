@@ -6,7 +6,7 @@
     </head>
     <body>
 
-        <!--        autenticación HTTP básica:
+        <!--    autenticación HTTP básica:
                 PHP comprueba si el navegador ha enviado un usuario y una contraseña.
                 Si no los ha enviado, header() solicita la identificación al navegador.
                 El usuario introduce sus credenciales en la ventana que aparece.
